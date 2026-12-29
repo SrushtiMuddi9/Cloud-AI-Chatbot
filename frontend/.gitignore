@@ -1,0 +1,17 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Uploaded documents
+uploads/
+
+# React
+node_modules/
+dist/
+
+# Environment and editor
+.vscode/
+.DS_Store

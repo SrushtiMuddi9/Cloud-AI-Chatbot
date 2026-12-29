@@ -1,0 +1,24 @@
+
+# Python
+venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# API keys and secrets
+.env
+**/.env
+
+# Uploaded PDFs
+uploads/
+**/uploads/
+
+# React
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Editor
+.vscode/
+.DS_Store
